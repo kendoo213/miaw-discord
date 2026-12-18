@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="icone.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miaw.tv pour Discord · Affiche ce que tu regardes sur ton profil</title>
+<meta name="description" content="Affiche sur ton profil Discord le film, la série, l'animé, la musique ou la chaîne que tu regardes sur Miaw.tv.">
+<style>
+:root{--fond:#05080a;--carte:#0d1215;--bord:rgba(250,251,251,.1);--texte:#fafbfb;--doux:#9aa3a8;--accent:#c9e39a;--accent-fonce:#d6eab0;--ok:#c9e39a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:16px/1.65 "Instrument Sans","Segoe UI Variable Text",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+.page{max-width:820px;margin:0 auto;padding:56px 22px 80px}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.1;margin:0 0 14px;letter-spacing:-.5px}
+h2{font-size:22px;margin:56px 0 14px}
+h3{font-size:16px;margin:0 0 4px}
+p{color:var(--doux);margin:0 0 14px}
+.chapeau{font-size:18px;max-width:620px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 10px}
+.bouton{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:14px 28px;font-weight:600;text-decoration:none;background:var(--accent);color:#141b0b}
+.bouton:hover{background:var(--accent-fonce)}
+.bouton.second{background:transparent;color:var(--texte);border:1px solid var(--bord)}
+.petit{font-size:13px;color:var(--doux)}
+.apercu{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:30px}
+.activite{background:#232428;border-radius:10px;padding:12px 14px;font-size:13px;color:#dbdee1}
+.activite .titre{font-size:12px;color:#b5bac1;margin-bottom:8px}
+.activite .ligne{display:flex;gap:12px;align-items:center}
+.vignette{width:60px;height:60px;border-radius:8px;flex:none;display:grid;place-items:center;font-size:11px;text-align:center;line-height:1.2}
+.activite b{color:#f2f3f5;font-weight:600}
+.etapes{display:grid;gap:12px;counter-reset:e}
+.etape{background:var(--carte);border:1px solid var(--bord);border-radius:20px;padding:18px 18px 18px 64px;position:relative;counter-increment:e}
+.etape::before{content:counter(e);position:absolute;left:18px;top:18px;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#141b0b;display:grid;place-items:center;font-weight:700}
+.etape p{margin:0}
+details{background:var(--carte);border:1px solid var(--bord);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 0}
+.code{font-family:ui-monospace,Consolas,monospace;background:var(--bord);padding:1px 6px;border-radius:5px;color:var(--texte)}
+footer{margin-top:60px;border-top:1px solid var(--bord);padding-top:20px;font-size:13px;color:var(--doux)}
+</style>
+</head>
+<body>
+<main class="page">
+
+<h1>Montre ce que tu regardes<br>sur ton profil Discord</h1>
+<p class="chapeau">Films, séries, animés, musique et chaînes en direct : tes amis voient ce que tu regardes sur Miaw.tv, avec l'affiche, l'épisode et le temps restant. Comme Spotify, mais pour Miaw.</p>
+
+<div class="actions">
+ <!-- Remplacer par le lien de l'extension sur le Chrome Web Store / Edge Add-ons une fois publiée -->
+ <a class="bouton" href="#LIEN-CHROME-WEB-STORE">Ajouter à Chrome</a>
+ <a class="bouton second" href="#LIEN-EDGE-ADDONS">Ajouter à Edge</a>
+</div>
+<p class="petit">Gratuit · Windows · Chrome, Edge ou Brave · Application Discord pour PC</p>
+
+<div class="apercu" aria-label="Exemples d'affichage sur Discord">
+ <div class="activite"><div class="titre">Regarde Miaw</div><div class="ligne"><div class="vignette" style="background:#2a2d4a;color:#c7cdf5">Affiche</div><div><b>Solo Leveling sur Miaw</b><br>Saison 1 · Épisode 3</div></div></div>
+ <div class="activite"><div class="titre">Écoute Miaw</div><div class="ligne"><div class="vignette" style="background:#3a2a2a;color:#f5cfc7">Pochette</div><div><b>Au DD</b><br>PNL sur Miaw</div></div></div>
+ <div class="activite"><div class="titre">Regarde Miaw</div><div class="ligne"><div class="vignette" style="background:#1f3550;color:#c4dcf5">Logo</div><div><b>TF1 sur Miaw</b><br>En direct</div></div></div>
+</div>
+
+<h2>Installation en 1 minute</h2>
+<div class="etapes">
+ <div class="etape"><h3>Ajoute l'extension</h3><p>Clique sur « Ajouter à Chrome » (ou Edge) ci-dessus, puis sur « Ajouter l'extension ».</p></div>
+ <div class="etape"><h3>Installe le module Discord</h3><p>Une page s'ouvre toute seule et télécharge le module. Clique sur <b>Installer</b>. Si Windows affiche « Windows a protégé votre ordinateur », clique sur <b>Informations complémentaires</b> puis <b>Exécuter quand même</b>.</p></div>
+ <div class="etape"><h3>C'est tout</h3><p>Garde l'application Discord ouverte et regarde quelque chose sur Miaw.tv : ton profil se met à jour automatiquement. Il n'y a rien à relancer, même après un redémarrage.</p></div>
+</div>
+<p class="petit" style="margin-top:12px">La page ne s'est pas ouverte ? <a href="https://github.com/kiza213/miaw-discord/releases/latest/download/Installer-Miaw.exe">Télécharge le module ici</a> et double-clique dessus.</p>
+
+<h2>Questions fréquentes</h2>
+<details><summary>Pourquoi faut-il un module en plus de l'extension ?</summary>
+<p>Un navigateur n'a pas le droit de parler directement à l'application Discord. Le module, très léger, fait le lien sur ton PC. C'est le navigateur qui le lance et l'arrête tout seul, sans fenêtre.</p></details>
+<details><summary>Rien ne s'affiche sur mon profil</summary>
+<p>1. L'application Discord pour PC doit être ouverte (pas Discord dans le navigateur).<br>
+2. Dans Discord : Paramètres › Confidentialité de l'activité › active « Partager ton activité ».<br>
+3. Clique sur l'icône de l'extension : elle indique si le module est installé et si Discord est connecté.<br>
+4. Recharge la page Miaw.tv (F5).</p></details>
+<details><summary>Windows dit que le fichier n'est pas courant ou pourrait être dangereux</summary>
+<p>C'est l'avertissement habituel pour un petit programme récent et non signé. Le module ne demande pas de droits administrateur et ne s'installe que pour ton compte Windows.</p></details>
+<details><summary>Qui voit mon activité ?</summary>
+<p>Les personnes qui peuvent voir ton activité Discord, selon tes réglages Discord. Pour arrêter le partage, désactive « Partager ton activité » dans Discord, ou retire l'extension.</p></details>
+<details><summary>Comment le désinstaller ?</summary>
+<p>Retire l'extension du navigateur. Pour le module : Paramètres Windows › Applications › Applications installées › <span class="code">Miaw pour Discord</span> › Désinstaller.</p></details>
+<details><summary>Mac, Linux, téléphone ?</summary>
+<p>Pour l'instant, uniquement Windows avec Chrome, Edge ou Brave.</p></details>
+
+<h2>Confidentialité</h2>
+<p>L'extension fonctionne uniquement sur miaw.tv et miaw.ltd. Elle lit le titre de ce que tu regardes ou écoutes, la position de lecture et les images publiques (affiche, pochette, logo de chaîne), et les transmet au module installé sur ton PC, qui les envoie à ton application Discord. Aucun historique n'est conservé, rien n'est envoyé à nos serveurs. <a href="confidentialite.html">Politique de confidentialité complète</a>.</p>
+
+<footer>Besoin d'aide ? <a href="https://discord.gg/miawtv">Discord Miaw (discord.gg/miawtv)</a> · <a href="https://miaw.tv/support">miaw.tv/support</a><br>Miaw.tv pour Discord. Discord est une marque de Discord Inc. Ce module n'est pas affilié à Discord.</footer>
+</main>
+</body>
+</html>
